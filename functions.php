@@ -30,8 +30,11 @@ throw new Exception('Invalid file type');
 }
 
 
-if ($file['size'] > 2000000) {
+if ($file['size'] > 20000000) {
 throw new Exception('File too large');
+}
+if (! is_dir("uploads")){
+	mkdir("uploads");
 }
 
 
